@@ -1,0 +1,27 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #f5f2eb; color: #233b30; }
+header { background: #173c30; color: white; padding: 22px 6%; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px; }
+.logo { font-size: 24px; font-weight: bold; }
+nav { display: flex; gap: 20px; flex-wrap: wrap; }
+nav a { color: white; text-decoration: none; padding: 6px 0; }
+nav a[aria-current] { border-bottom: 2px solid #e8bc78; }
+main { max-width: 1000px; margin: 40px auto; padding: 0 24px; }
+h1 { font-size: clamp(32px, 6vw, 56px); margin: 12px 0; line-height: 1.05; }
+p { line-height: 1.6; }
+.hero { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: center; }
+.scene { background: #dce8d9; border-radius: 24px; min-height: 300px; display: grid; place-items: center; overflow: hidden; }
+.scene svg { width: 85%; max-width: 340px; }
+button, .button { display: inline-block; background: #255a45; color: white; border: 0; border-radius: 8px; padding: 13px 20px; font: inherit; text-decoration: none; cursor: pointer; }
+button:focus-visible, a:focus-visible { outline: 3px solid #c77b32; outline-offset: 4px; }
+.hint { color: #51675b; font-size: 14px; }
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 30px; }
+.card { background: white; border-radius: 16px; padding: 20px; }
+.gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: center; }
+.controls { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+form { background: white; border-radius: 16px; padding: 24px; }
+label { display: block; margin: 14px 0 6px; }
+input, select { width: 100%; padding: 12px; font: inherit; border: 1px solid #a4b2a7; border-radius: 8px; }
+form .controls { margin-top: 20px; }
+#result { min-height: 52px; }
+footer { margin-top: 50px; border-top: 1px solid #d5d9d0; text-align: center; padding: 20px; color: #51675b; font-size: 14px; }
+@media (max-width: 650px) { .hero, .gallery, .cards { grid-template-columns: 1fr; } }
